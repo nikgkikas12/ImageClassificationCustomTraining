@@ -31,6 +31,5 @@ Leverages a pretrained ResNet‑18 backbone for efficient transfer learning.
 ```bash
 git clone https://github.com/yourusername/custom-image-classifier.git
 cd custom-image-classifier
-
-
+```
 <img width="1081" height="796" alt="Στιγμιότυπο οθόνης 2026-05-08 173150" src="https://github.com/user-attachments/assets/43001bae-1f63-44a4-b5af-3bd70d0de3d2" />
